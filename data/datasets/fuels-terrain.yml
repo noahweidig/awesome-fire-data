@@ -55,7 +55,7 @@
   format: [HDF]
   license: NASA open data
   update: Ongoing
-  access: https://lpdaac.usgs.gov/products/gedi02_av002/
+  access: https://doi.org/10.5067/GEDI/GEDI02_A.002
   docs: https://gedi.umd.edu/data/products/
   tags: [Global, API, Bulk download, HDF, NASA open data, Ongoing, Point or station, Vegetation]
   related: [landfire, treemap]

@@ -18,8 +18,8 @@ tags:
 
 Expected annual loss, social vulnerability and community resilience for 18 natural hazards, including wildfire.
 
-[:lucide-download: Access data](https://hazards.fema.gov/nri/data-resources){ .md-button .md-button--primary }
-[:lucide-book-open: Documentation](https://hazards.fema.gov/nri/){ .md-button }
+[:lucide-download: Access data](https://www.fema.gov/emergency-managers/practitioners/resilience-analysis-and-planning-tool){ .md-button .md-button--primary }
+[:lucide-book-open: Documentation](https://www.fema.gov/emergency-managers/practitioners/resilience-analysis-and-planning-tool){ .md-button }
 
 ## At a glance
 
@@ -36,7 +36,7 @@ Expected annual loss, social vulnerability and community resilience for 18 natur
 
 !!! warning "Caveat"
 
-    The wildfire score comes from a modeled hazard layer. Check the technical documentation before comparing with local risk assessments. In December 2025 FEMA said NRI data moves into the Resilience Analysis and Planning Tool, so links on hazards.fema.gov may change. Confirm the current download location. GAO reports that DHS plans no further routine NRI updates after folding it into RAPT.
+    The wildfire score comes from a modeled hazard layer. Check the technical documentation before comparing with local risk assessments. In December 2025 FEMA said NRI data moves into the Resilience Analysis and Planning Tool, and the old hazards.fema.gov/nri pages now redirect there. Confirm the current download location. GAO reports that DHS plans no further routine NRI updates after folding it into RAPT.
 
 ## Related datasets
 
@@ -44,6 +44,6 @@ Expected annual loss, social vulnerability and community resilience for 18 natur
 - [Wildfire Risk to Communities](../risk-management/wildfire-risk-to-communities.md)
 - [Wildfire Hazard Potential](../risk-management/whp.md)
 
-<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "Dataset", "name": "FEMA National Risk Index", "description": "Expected annual loss, social vulnerability and community resilience for 18 natural hazards, including wildfire.", "url": "https://noahweidig.github.io/awesome-fire-data/datasets/risk-management/fema-nri/", "creator": {"@type": "Organization", "name": "FEMA"}, "spatialCoverage": "United States", "temporalCoverage": "Periodic releases (latest December 2025, version 1.20.0)", "keywords": ["United States", "Bulk download", "CSV", "Shapefile", "GeoDatabase", "Periodic", "See provider", "Vector", "Risk"], "license": "See FEMA terms", "sameAs": "https://hazards.fema.gov/nri/", "distribution": [{"@type": "DataDownload", "contentUrl": "https://hazards.fema.gov/nri/data-resources", "encodingFormat": "CSV"}, {"@type": "DataDownload", "contentUrl": "https://hazards.fema.gov/nri/data-resources", "encodingFormat": "Shapefile"}, {"@type": "DataDownload", "contentUrl": "https://hazards.fema.gov/nri/data-resources", "encodingFormat": "GeoDatabase"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org/", "@type": "Dataset", "name": "FEMA National Risk Index", "description": "Expected annual loss, social vulnerability and community resilience for 18 natural hazards, including wildfire.", "url": "https://noahweidig.github.io/awesome-fire-data/datasets/risk-management/fema-nri/", "creator": {"@type": "Organization", "name": "FEMA"}, "spatialCoverage": "United States", "temporalCoverage": "Periodic releases (latest December 2025, version 1.20.0)", "keywords": ["United States", "Bulk download", "CSV", "Shapefile", "GeoDatabase", "Periodic", "See provider", "Vector", "Risk"], "license": "See FEMA terms", "sameAs": "https://www.fema.gov/emergency-managers/practitioners/resilience-analysis-and-planning-tool", "distribution": [{"@type": "DataDownload", "contentUrl": "https://www.fema.gov/emergency-managers/practitioners/resilience-analysis-and-planning-tool", "encodingFormat": "CSV"}, {"@type": "DataDownload", "contentUrl": "https://www.fema.gov/emergency-managers/practitioners/resilience-analysis-and-planning-tool", "encodingFormat": "Shapefile"}, {"@type": "DataDownload", "contentUrl": "https://www.fema.gov/emergency-managers/practitioners/resilience-analysis-and-planning-tool", "encodingFormat": "GeoDatabase"}]}</script>
 
 [:lucide-arrow-left: Back to Risk, WUI & management](index.md){ .md-button }
