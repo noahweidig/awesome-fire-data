@@ -159,8 +159,8 @@
   format: [Tabular web download]
   license: See WRCC terms
   update: Continuous
-  access: https://raws.dri.edu/
-  docs: https://raws.dri.edu/
+  access: https://wrcc-archive.dri.edu/wraws/
+  docs: https://wrcc-archive.dri.edu/wraws/
   tags: [United States, Tabular, Continuous, See provider, Point or station, Weather]
   related: [gridmet, wfas]
   caveat: Public data are not quality controlled. A 2025 mailing-list post quoting WRCC says raw public access is limited to the prior 30 days, with older data on request and possibly for a fee. I could not confirm that on an official page. The R package RAWSmet downloads and parses WRCC data.

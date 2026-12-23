@@ -25,7 +25,7 @@
   format: [HDF, NetCDF]
   license: NASA open data
   update: Static
-  access: https://ghrc.nsstc.nasa.gov/pub/lis/climatology/
-  docs: https://ghrc.nsstc.nasa.gov/uso/ds_details/collections/loCv2.3.2015.html
+  access: https://search.earthdata.nasa.gov/search/granules?p=C1995863244-GHRC_DAAC
+  docs: https://doi.org/10.5067/LIS/LIS-OTD/DATA302
   tags: [Global, Bulk download, HDF, NetCDF, NASA open data, Static, Grid over 5 km, Lightning]
   caveat: A climatology, not event-level data. Use GLM for recent individual strikes.
